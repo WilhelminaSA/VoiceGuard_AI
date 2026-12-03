@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Generated output
+outputs/*
+!outputs/.gitkeep
+
+# IDE settings
+.vscode/
