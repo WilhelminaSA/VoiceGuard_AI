@@ -10,7 +10,7 @@
 
 **GitHub Repository:** https://github.com/WilhelminaSA/VoiceGuard_AI
 
-**Target Git Commit SHA:** 07c8353a8b2001ec459c8c9bf9d4e40e47953e8d
+**Target Git Commit SHA:** 1e63422bb1442611ab6bfeb9b48da195b62a1c21
 
 ## 1. Problem Definition
 
