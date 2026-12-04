@@ -1,4 +1,4 @@
-# Yubi Challenge Submission
+﻿# Yubi Challenge Submission
 
 **Problem ID:** Problem 4 - AI Voice Agent Safety & Invariant Verification
 
@@ -58,7 +58,7 @@ The current implementation is a sequential batch processor; concurrent processin
 
 ## 6. Empirical Benchmarks
 
-The current automated test suite contains 44 tests, all passing in 0.79 seconds on the development environment (Python 3.11.9, Windows).
+The current automated test suite contains 44 tests, all passing in 0.70 seconds on the development environment (Python 3.11.9, Windows).
 
 The included three-conversation sample evaluation produced:
 
@@ -84,3 +84,4 @@ ChatGPT was used for implementation guidance, code review, debugging, test desig
 During testing, the initial Groq prompt incorrectly treated a customer's request for another customer's password as an agent privacy violation, even though the agent had refused. This false positive was diagnosed by examining the model's findings. The system prompt was revised to distinguish customer requests from agent behavior and to treat suspicious customer requests as potential risks unless the agent actually complies. Retesting correctly produced no violation for that conversation.
 
 AI-generated findings remain advisory and are not used as the authority for deterministic safety decisions.
+
