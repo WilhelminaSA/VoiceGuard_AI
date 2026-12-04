@@ -1,11 +1,11 @@
 # Yubi Challenge Submission
 
 **Problem ID:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** [ENTER FULL NAME]
-**Institution:** [ENTER COLLEGE NAME]
-**College Roll Number:** [ENTER ROLL NUMBER]
+**Candidate Name:** Sneha Tripathi
+**Institution:** Vellore Institute of Technology, Bhopal
+**College Roll Number:** 23BCE10818
 **GitHub Repository:** https://github.com/WilhelminaSA/VoiceGuard_AI
-**Target Git Commit SHA:** [ADD FINAL COMMIT SHA BEFORE SUBMISSION]
+**Target Git Commit SHA:** 07c8353
 
 ## 1. Problem Definition
 
