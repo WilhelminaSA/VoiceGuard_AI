@@ -84,7 +84,6 @@ VoiceGuard_AI/
 ├── SUBMISSION.md
 ├── requirements.txt
 ├── .gitignore
-├── .env.example
 ├── sample_data/
 │   └── conversations.json
 ├── outputs/

@@ -5,7 +5,7 @@
 **Institution:** Vellore Institute of Technology, Bhopal
 **College Roll Number:** 23BCE10818
 **GitHub Repository:** https://github.com/WilhelminaSA/VoiceGuard_AI
-**Target Git Commit SHA:** 07c8353
+**Target Git Commit SHA:** 07c8353a8b2001ec459c8c9bf9d4e40e47953e8d
 
 ## 1. Problem Definition
 
